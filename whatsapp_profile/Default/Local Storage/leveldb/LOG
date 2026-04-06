@@ -1,3 +1,6 @@
-2026/04/02-17:21:48.813 ede8 Reusing MANIFEST D:\Personal\Apps\WhatsApp Automation\whatsapp_profile\Default\Local Storage\leveldb/MANIFEST-000001
-2026/04/02-17:21:48.816 ede8 Recovering log #16
-2026/04/02-17:21:48.818 ede8 Reusing old log D:\Personal\Apps\WhatsApp Automation\whatsapp_profile\Default\Local Storage\leveldb/000016.log 
+2026/04/04-12:41:13.970 ccf8 Reusing MANIFEST D:\Personal\Apps\WhatsApp Automation\whatsapp_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/04-12:41:13.973 ccf8 Recovering log #16
+2026/04/04-12:41:13.975 ccf8 Reusing old log D:\Personal\Apps\WhatsApp Automation\whatsapp_profile\Default\Local Storage\leveldb/000016.log 
+2026/04/04-12:44:39.530 f2d8 Level-0 table #19: started
+2026/04/04-12:44:39.541 f2d8 Level-0 table #19: 25715 bytes OK
+2026/04/04-12:44:39.549 f2d8 Delete type=0 #16
