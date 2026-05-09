@@ -1,5 +1,12 @@
 .venv
 .vscode
 .pytest_cache
-whatsapp_profile
+__pycache__/
+*.pyc
 .claude
+chrome_data/
+whatsapp_profile/
+whatsapp_cookies.pkl
+chrome_profile.zip
+tests/
+group_members.csv
